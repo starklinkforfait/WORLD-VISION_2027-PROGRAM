@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026 CHURCH AWARD</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#09264C;color:white}
+header{background:#D95B13;padding:23px 12px;text-align:center}
+header h1{font-size:25px;letter-spacing:1px}
+header p{margin-top:7px;font-size:12px}
+main{min-height:75vh;padding:25px 15px;max-width:650px;margin:auto}
+.page{display:none}.page.active{display:block}
+h2{text-align:center;margin-bottom:12px;font-size:23px}
+.subtitle{text-align:center;color:#cbd5e1;font-size:13px;margin-bottom:25px}
+.terms{background:#12365E;border:1px solid #49617C;padding:17px;border-radius:10px;margin-bottom:20px}
+.terms p{margin:13px 0;line-height:1.5}
+.check{display:flex;gap:10px;align-items:flex-start;line-height:1.5;margin:20px 0}
+.check input{width:19px;height:19px;flex-shrink:0;accent-color:#F28A35}
+.field{margin-bottom:16px}
+label{display:block;font-size:14px;font-weight:bold;margin-bottom:7px}
+input,select,textarea{width:100%;padding:13px;border:1px solid #cbd5e1;border-radius:6px;font-size:15px;background:white;color:#172033;outline:none}
+input:focus,select:focus,textarea:focus{border:2px solid #F28A35}
+button{width:100%;padding:15px;background:#D95B13;color:white;border:0;border-radius:7px;font-size:16px;font-weight:bold;cursor:pointer;margin-top:12px}
+button:disabled{opacity:.45;cursor:not-allowed}
+.back{background:#536A86}.error{color:#ffb4a9;font-size:13px;margin-top:6px}
+footer{background:#D95B13;padding:17px;text-align:center;font-size:12px}
+
+.gift-card{background:#12365E;border:1px solid #49617C;border-radius:10px;padding:16px;margin:14px 0}
+.gift-card h3{font-size:18px;margin-bottom:10px;color:#fff}
+.gift-card p{color:#cbd5e1;line-height:1.5}
+.gift-card button{margin-top:14px}
+
+
+.preview-nav{max-width:650px;margin:12px auto 0;padding:10px 15px;display:flex;gap:7px;align-items:center;justify-content:center;flex-wrap:wrap}
+.preview-nav strong{font-size:11px;color:#dbeafe;margin-right:4px}
+.preview-nav button{width:auto;min-width:38px;margin:0;padding:9px 12px;background:#12365E;border:1px solid #7890aa}
+.preview-note{max-width:650px;margin:0 auto;padding:0 15px 10px;text-align:center;color:#cbd5e1;font-size:11px}
+.lesson-card{background:#12365E;border:1px solid #49617C;border-radius:10px;padding:16px;margin:14px 0;line-height:1.55}
+.lesson-card h3{color:#F28A35;margin-bottom:10px;font-size:18px}
+.lesson-card ol,.lesson-card ul{padding-left:22px;margin:10px 0}
+.lesson-card li{margin:7px 0}
+.lesson-note{color:#cbd5e1;font-size:12px;margin-top:12px}
+.lesson-card.safety{border-color:#D95B13}
+.waiting-panel{max-width:560px;margin:30px auto;text-align:center;background:#12365E;border:1px solid #49617C;border-radius:14px;padding:28px 18px}
+.waiting-panel .wait-icon{font-size:48px;color:#F28A35;margin-bottom:12px}
+.waiting-panel h2{font-size:30px;color:#F28A35;margin:8px 0}
+.waiting-panel p{line-height:1.6;margin:12px 0}
+.waiting-status{font-size:13px;color:#cbd5e1;margin-top:18px}
+\n</style>
+</head>
+<body>
+<header><h1>2026 CHURCH AWARD</h1><p>CBY CHURCH • OFFICIAL REGISTRATION</p></header>
+<nav class="preview-nav" aria-label="Page preview navigation">
+<strong>PREVIEW PAGES</strong>
+<button type="button" onclick="showPage(1)">1</button>
+<button type="button" onclick="showPage(2)">2</button>
+<button type="button" onclick="showPage(3)">3</button>
+<button type="button" onclick="showPage(4)">4</button>
+<button type="button" onclick="showPage(5)">5</button>
+<button type="button" onclick="showPage(6)">6</button>
+<button type="button" onclick="showPage(7)">7</button>
+<button type="button" onclick="showPage(8)">8</button>
+<button type="button" onclick="showPage(9)">9</button>
+</nav>
+<p class="preview-note">Preview mode: you can open any page to review the design. No registration details are sent or saved.</p>
+<main>
+<section class="page active" id="page1">
+<h2>TERMS &amp; CONDITIONS</h2>
+<p class="subtitle">Please read the requirements before proceeding.</p>
+<div class="terms">
+<p>✓ Must be a member of CBY Church.</p>
+<p>✓ Must be above 28 years old.</p>
+<p>✓ Must have an active phone number.</p>
+<p>✓ Must understand the 2026 Church Award programme.</p>
+</div>
+<label class="check"><input type="checkbox" id="agreeTerms"><span>I have read, understood and agree to all the terms and conditions of the 2026 Church Award.</span></label>
+<button id="continue1" disabled onclick="showPage(2)">AGREE &amp; CONTINUE</button>
+</section>
+<section class="page" id="page2">
+<h2>PERSONAL DETAILS</h2>
+<p class="subtitle">Please provide your correct personal information.</p>
+<form id="personalForm">
+<div class="field"><label for="fullName">Full Name *</label><input type="text" id="fullName" placeholder="Enter your full name" required></div>
+<div class="field"><label for="gender">Gender *</label><select id="gender" required><option value="">Select gender</option><option>Male</option><option>Female</option></select></div>
+<div class="field"><label for="email">Email Address *</label><input type="email" id="email" placeholder="Enter your email address" required></div>
+<div class="field"><label for="phone">Phone Number *</label><input type="tel" id="phone" placeholder="Enter active phone number" required></div>
+<div class="field"><label for="occupation">Occupation *</label><input type="text" id="occupation" placeholder="Enter your occupation" required></div>
+<div class="field"><label for="marital">Marital Status *</label><select id="marital" required><option value="">Select marital status</option><option>Single</option><option>Married</option><option>Divorced</option><option>Widowed</option></select></div>
+<div class="field"><label for="age">Age *</label><input type="number" id="age" placeholder="Enter your age" min="29" max="120" required><div id="ageError" class="error"></div></div>
+<div class="field"><label for="education">Level of Education *</label><select id="education" required><option value="">Select education level</option><option>Primary</option><option>Secondary</option><option>Certificate</option><option>Diploma</option><option>Bachelor's Degree</option><option>Master's Degree</option><option>PhD</option><option>Other</option></select></div>
+<div class="field"><label for="disability">Disability Status (optional)</label><select id="disability"><option value="">Select disability status</option><option>None</option><option>Physical Disability</option><option>Visual Disability</option><option>Hearing Disability</option><option>Speech Disability</option><option>Other</option><option>Prefer not to say</option></select></div>
+<div class="field"><label for="town">Town *</label><input type="text" id="town" placeholder="Enter your town" required></div>
+<div class="field"><label for="address">Residential Address *</label><textarea id="address" rows="3" placeholder="Enter your residential address" required></textarea></div>
+<hr style="border-color:#536A86;margin:22px 0">
+<label class="check"><input type="checkbox" id="confirmInfo"><span>I confirm that all the information I have provided is correct and accurate.</span></label>
+<button type="submit" id="continue2" disabled>CONFIRM &amp; CONTINUE</button>
+<button type="button" class="back" onclick="showPage(1)">BACK TO PAGE 1</button>
+</form>
+</section>
+
+<section class="page" id="page3">
+<h2>CHURCH AWARD QUESTIONS</h2>
+<p class="subtitle">Help us understand your awareness and experience of the CBY Church Award.</p>
+<form id="awardForm">
+<div class="field"><label for="source">1. How did you get to know about the CBY Church Award? *</label><select id="source" required><option value="">Select one</option><option>Facebook</option><option>WhatsApp</option><option>TikTok</option><option>Instagram</option><option>Google</option><option>Other</option></select></div>
+<div class="field"><label for="firstParticipation">2. Is this your first participation in the Church Award? *</label><select id="firstParticipation" required><option value="">Select an answer</option><option>Yes</option><option>No</option></select></div>
+<div class="field"><label for="beneficiary">3. Do you know someone who has been helped by our Church Award? *</label><select id="beneficiary" required><option value="">Select an answer</option><option>Yes</option><option>No</option></select></div>
+<div class="field"><label for="villageImportance">4. Do you see any importance of our Church Award in your village? *</label><select id="villageImportance" required><option value="">Select an answer</option><option>Yes</option><option>No</option></select></div>
+<div class="field"><label for="helpedVillage">5. Have you helped someone in your village? *</label><select id="helpedVillage" required><option value="">Select an answer</option><option>Yes</option><option>No</option></select></div>
+<div class="field"><label for="countryImpact">6. Do you think the Church Award has an impact in your country? *</label><select id="countryImpact" required><option value="">Select an answer</option><option>Yes</option><option>No</option></select></div>
+<div class="field"><label for="recommend">7. Would you recommend the CBY Church Award to other people in your community? *</label><select id="recommend" required><option value="">Select an answer</option><option>Yes</option><option>No</option></select></div>
+<div class="field"><label for="encourage">8. Do you think the Church Award encourages people to help the less fortunate? *</label><select id="encourage" required><option value="">Select an answer</option><option>Yes</option><option>No</option></select></div>
+<div class="field"><label for="focusArea">9. Which area should the Church Award give more attention to? *</label><select id="focusArea" required><option value="">Select an area</option><option>Education</option><option>Healthcare</option><option>Food assistance</option><option>Youth empowerment</option><option>Support for people with disabilities</option><option>Community development</option><option>Other</option></select></div>
+<div class="field"><label for="suggestions">10. What improvements would you recommend for the future of the Church Award? (Maximum 30 words)</label><textarea id="suggestions" rows="4" maxlength="250" placeholder="Write your suggestion here..."></textarea><div id="wordCount" class="error">0 / 30 words</div></div>
+<button type="submit">CONTINUE TO GIFTS</button>
+<button type="button" class="back" onclick="showPage(2)">BACK TO PAGE 2</button>
+</form>
+</section>
+
+
+<section class="page" id="page4">
+<h2>CHURCH AWARD GIFTS</h2>
+<p class="subtitle">Review the award and its return travel fare, then choose your preferred gift.</p>
+<div id="giftList">
+<div class="gift-card"><h3>Money Award — ZMW 5,000</h3><p>Return travel fare: <strong>ZMW 5</strong></p><button type="button" onclick="chooseGift('Money Award — ZMW 5,000','ZMW 5',event)">CHOOSE THIS GIFT</button></div>
+<div class="gift-card"><h3>Money Award — ZMW 10,000</h3><p>Return travel fare: <strong>ZMW 8</strong></p><button type="button" onclick="chooseGift('Money Award — ZMW 10,000','ZMW 8',event)">CHOOSE THIS GIFT</button></div>
+<div class="gift-card"><h3>Money Award — ZMW 15,000</h3><p>Return travel fare: <strong>ZMW 11</strong></p><button type="button" onclick="chooseGift('Money Award — ZMW 15,000','ZMW 11',event)">CHOOSE THIS GIFT</button></div>
+<div class="gift-card"><h3>Money Award — ZMW 18,000</h3><p>Return travel fare: <strong>ZMW 14</strong></p><button type="button" onclick="chooseGift('Money Award — ZMW 18,000','ZMW 14',event)">CHOOSE THIS GIFT</button></div>
+<div class="gift-card"><h3>Money Award — ZMW 22,000</h3><p>Return travel fare: <strong>ZMW 19</strong></p><button type="button" onclick="chooseGift('Money Award — ZMW 22,000','ZMW 19',event)">CHOOSE THIS GIFT</button></div>
+<div class="gift-card"><h3>Money Award — ZMW 23,500</h3><p>Return travel fare: <strong>ZMW 21</strong></p><button type="button" onclick="chooseGift('Money Award — ZMW 23,500','ZMW 21',event)">CHOOSE THIS GIFT</button></div>
+<div class="gift-card"><h3>Money Award — ZMW 26,000</h3><p>Return travel fare: <strong>ZMW 24</strong></p><button type="button" onclick="chooseGift('Money Award — ZMW 26,000','ZMW 24',event)">CHOOSE THIS GIFT</button></div>
+<div class="gift-card"><h3>Money Award — ZMW 30,000</h3><p>Return travel fare: <strong>ZMW 29</strong></p><button type="button" onclick="chooseGift('Money Award — ZMW 30,000','ZMW 29',event)">CHOOSE THIS GIFT</button></div>
+<div class="gift-card"><h3>Money Award — ZMW 35,000</h3><p>Return travel fare: <strong>ZMW 30</strong></p><button type="button" onclick="chooseGift('Money Award — ZMW 35,000','ZMW 30',event)">CHOOSE THIS GIFT</button></div>
+<div class="gift-card"><h3>Motorbike Award</h3><p>Return travel fare: <strong>ZMW 18</strong></p><button type="button" onclick="chooseGift('Motorbike Award','ZMW 18',event)">CHOOSE THIS GIFT</button></div>
+<div class="gift-card"><h3>Car Award</h3><p>Return travel fare: <strong>ZMW 22</strong></p><button type="button" onclick="chooseGift('Car Award','ZMW 22',event)">CHOOSE THIS GIFT</button></div>
+<div class="gift-card"><h3>Modern House Award</h3><p>Return travel fare: <strong>ZMW 36</strong></p><button type="button" onclick="chooseGift('Modern House Award','ZMW 36',event)">CHOOSE THIS GIFT</button></div>
+</div>
+<div id="giftSelection" class="terms" aria-live="polite">No gift selected yet. Select an award to continue.</div>
+<button type="button" id="continueGift" disabled onclick="showPage(5)">CONTINUE TO PAGE 5</button>
+<button type="button" class="back" onclick="showPage(3)">BACK TO PAGE 3</button>
+</section>
+
+<section class="page" id="page5">
+<h2>A LESSON TO LEARN</h2>
+<p class="subtitle">Simple guidance on sending money from Zambia to Kenya.</p>
+<div class="lesson-card">
+<h3>1. AIRTEL MONEY ZAMBIA</h3>
+<p><strong>Start:</strong> Dial <strong>*115#</strong> or open the Airtel Money menu.</p>
+<ol>
+<li>Choose the Send Money option.</li>
+<li>Look for International Transfer or Other Country.</li>
+<li>If Kenya is listed, select Kenya.</li>
+<li>Enter the recipient's Kenyan mobile number.</li>
+<li>Enter the amount and review the displayed exchange rate and charges.</li>
+<li>Check the recipient details carefully.</li>
+<li>Confirm only if Kenya and the recipient's wallet are supported and all details are correct.</li>
+</ol>
+<p class="lesson-note">Menu options and eligibility can vary. If Kenya is not shown, contact Airtel Zambia before proceeding.</p>
+</div>
+<div class="lesson-card">
+<h3>2. MTN MOMO ZAMBIA</h3>
+<p><strong>Start:</strong> Dial <strong>*115#</strong> or open the MTN MoMo app.</p>
+<ol>
+<li>Open the Send Money menu.</li>
+<li>Look for International Transfer.</li>
+<li>Check whether Kenya is listed as a destination.</li>
+<li>Check whether the recipient's Kenyan mobile wallet is supported.</li>
+<li>If supported, enter the recipient's number and amount.</li>
+<li>Review the recipient details, exchange rate and charges.</li>
+<li>Confirm only when all details are correct.</li>
+</ol>
+<p class="lesson-note">Direct MTN MoMo transfers to Kenyan mobile wallets have not been confirmed. If Kenya is not listed, contact MTN Zambia before sending.</p>
+</div>
+<div class="lesson-card safety">
+<h3>IMPORTANT SAFETY TIPS</h3>
+<ul>
+<li>Never share your PIN or OTP with anyone.</li>
+<li>Verify the recipient's name and phone number.</li>
+<li>Check the exchange rate and transaction fees before confirming.</li>
+<li>Keep your transaction confirmation message.</li>
+<li>Do not send money to claim or unlock an award. Verify any award or travel arrangements directly with the church through independently confirmed contacts.</li>
+</ul>
+</div>
+<button type="button" onclick="showPage(6)">CONTINUE TO PAGE 6</button>
+<button type="button" class="back" onclick="showPage(4)">BACK TO PAGE 4</button>
+</section>\n
+<section class="page" id="page6">
+<h2>CONFIRMATION OF YOUR PRESENCE</h2>
+<p class="subtitle">Confirm whether you attended the meeting and read the lesson carefully.</p>
+
+<div class="lesson-card">
+<h3>Were you present in the meeting?</h3>
+<p>Select one answer below.</p>
+<div class="field">
+<label for="meetingPresence">Meeting attendance *</label>
+<select id="meetingPresence" required>
+<option value="">Select your answer</option>
+<option value="yes">Yes, I was present</option>
+<option value="no">No, I was not present</option>
+</select>
+</div>
+</div>
+
+<div id="presentSection" class="lesson-card" style="display:none">
+<h3>Enter the message given during the meeting</h3>
+<p>Type the exact message that was shared during the meeting. Check your spelling and wording before submitting.</p>
+<div class="field">
+<label for="meetingMessage">Meeting message *</label>
+<textarea id="meetingMessage" rows="5" placeholder="Enter the exact message given during the meeting..."></textarea>
+</div>
+<label class="check">
+<input type="checkbox" id="messageCorrect">
+<span>I confirm that I have entered the correct message given during the meeting.</span>
+</label>
+<button type="button" id="submitMeeting" disabled onclick="submitMeetingMessage()">SUBMIT CONFIRMATION</button>
+<div id="meetingError" class="error" aria-live="polite"></div>
+<button type="button" id="continueTo7" style="display:none" onclick="showPage(7)">CONTINUE TO PAGE 7</button>
+</div>
+
+<div id="absentSection" class="lesson-card" style="display:none">
+<h3>Please read the lesson first</h3>
+<p>You selected that you were not present in the meeting. Please return to Page 5 and read the lesson before continuing.</p>
+<button type="button" onclick="showPage(5)">RETURN TO PAGE 5 – READ THE LESSON</button>
+</div>
+
+<button type="button" class="back" onclick="showPage(5)">BACK TO PAGE 5</button>
+</section>
+
+
+<section class="page" id="page7">
+<h2 style="font-size:32px;text-align:center;color:#F28A35">CONGRATULATIONS!</h2>
+<h2>LUNCH MONEY GIFT</h2>
+<p class="subtitle">Review the gift information and answer the meeting-notes question.</p>
+
+<div class="gift-card">
+<h3>LUNCH MONEY GIFT</h3>
+<p style="font-size:30px;font-weight:bold;color:#F28A35;margin:12px 0">ZMW 1,000</p>
+<p>This is the listed lunch money gift amount. No payment is required to claim or unlock this gift.</p>
+</div>
+
+<div class="lesson-card">
+<h3>Did you take notes during the meeting?</h3>
+<div class="field">
+<label for="meetingNotesChoice">Your answer *</label>
+<select id="meetingNotesChoice" required>
+<option value="">Select your answer</option>
+<option value="yes">Yes</option>
+<option value="no">No</option>
+</select>
+</div>
+</div>
+
+<div id="notesYesSection" class="lesson-card" style="display:none">
+<h3>Write the notes you took during the meeting</h3>
+<p>Please write the notes in your own words in the box below.</p>
+<div class="field">
+<label for="meetingNotes">Meeting notes *</label>
+<textarea id="meetingNotes" rows="6" placeholder="Write your meeting notes here..."></textarea>
+</div>
+<p class="lesson-note">This is a preview only. Your notes are not sent or saved by this standalone HTML page.</p>
+<button type="button" id="submitDay1Notes" disabled onclick="submitDay1MeetingNotes()">SUBMIT DAY 1 MEETING NOTES</button>
+</div>
+
+<div id="notesNoSection" class="lesson-card" style="display:none">
+<h3>Please return to Page 5</h3>
+<p>You selected NO. Please go back to Page 5 and read the lesson before continuing.</p>
+<button type="button" onclick="showPage(5)">RETURN TO PAGE 5 – READ THE LESSON</button>
+</div>
+
+<button type="button" class="back" onclick="showPage(6)">BACK TO PAGE 6</button>
+</section>
+
+
+<section class="page" id="page8">
+<h2 style="font-size:42px;line-height:1.12;text-align:center;color:#F28A35;margin:8px 0 22px">CONGRATULATIONS!</h2>
+<h2 style="font-size:23px">LUNCH MONEY GIFT</h2>
+<p class="subtitle">Day 2 meeting notes confirmation</p>
+
+<div class="gift-card" style="text-align:center;padding:22px">
+<h3 style="font-size:21px">LUNCH MONEY GIFT</h3>
+<p style="font-size:34px;font-weight:bold;color:#F28A35;margin:14px 0">ZMW 2,000</p>
+</div>
+
+<div class="lesson-card">
+<h3>Did you take notes on Day 2 of the meetings?</h3>
+<div class="field">
+<label for="day2NotesChoice">Your answer *</label>
+<select id="day2NotesChoice" required>
+<option value="">Select your answer</option>
+<option value="yes">Yes</option>
+<option value="no">No</option>
+</select>
+</div>
+</div>
+
+<div id="day2NotesYesSection" class="lesson-card" style="display:none">
+<h3>Write the notes you took on Day 2</h3>
+<p>Please write your Day 2 meeting notes in your own words.</p>
+<div class="field">
+<label for="day2Notes">Day 2 meeting notes *</label>
+<textarea id="day2Notes" rows="6" placeholder="Write your Day 2 meeting notes here..."></textarea>
+</div>
+<p class="lesson-note">Preview only: these notes are not sent or saved by this standalone HTML page.</p>
+<button type="button" id="submitDay2Notes" disabled onclick="submitDay2MeetingNotes()">SUBMIT DAY 2 MEETING NOTES</button>
+</div>
+
+<div id="day2NotesNoSection" class="lesson-card" style="display:none">
+<h3>Please return to Page 5</h3>
+<p>You selected NO. Please return to Page 5 and read the lesson before continuing.</p>
+<button type="button" onclick="showPage(5)">RETURN TO PAGE 5 – READ THE LESSON</button>
+</div>
+
+<button type="button" class="back" onclick="showPage(7)">BACK TO PAGE 7</button>
+</section>
+
+
+<section class="page" id="waitingPage">
+<div class="waiting-panel">
+<div class="wait-icon">◷</div>
+<h2 id="waitingHeading">PLEASE WAIT</h2>
+<h2>FOR APPROVAL</h2>
+<p id="waitingDescription">Your information has been submitted. Please wait while the administrator reviews your verification.</p>
+<p style="font-size:19px;font-weight:bold;color:#F28A35">PLEASE KEEP THIS PAGE OPEN. DON'T CLOSE IT.</p>
+<div class="wait-icon" aria-hidden="true">⟳</div>
+<p class="waiting-status" id="waitingStatus">Waiting for administrator response...</p>
+</div>
+</section>
+
+<section class="page" id="page9">
+<div style="text-align:center;padding:26px 12px 18px">
+<h2 style="font-size:44px;line-height:1.1;color:#F28A35;margin:8px 0 24px">CONGRATULATIONS!</h2>
+<div class="lesson-card" style="padding:24px;text-align:center">
+<h3 style="font-size:24px;line-height:1.35">Congratulations on participating in our 2026 Church Award!</h3>
+<p style="font-size:17px;line-height:1.65">Thank you for taking part in our programme and for sharing your time with CBY Church.</p>
+<p style="font-size:22px;line-height:1.45;font-weight:bold;color:#F28A35;margin-top:24px">We welcome you again next year!</p>
+</div>
+<div style="margin:28px 0 10px;text-align:center">
+<p style="font-size:17px;font-weight:bold;color:#FFFFFF">WITH THANKS,</p>
+<h3 style="font-size:25px;color:#F28A35">CBY CHURCH</h3>
+<p style="font-size:13px;color:#FFFFFF">2026 CHURCH AWARD</p>
+</div>
+</div>
+</section>
+
+</main>
+<footer>2026 CHURCH AWARD • CBY CHURCH</footer>
+<script>
+function showPage(number){
+ document.querySelectorAll('.page').forEach(page=>page.classList.remove('active'));
+ const target = typeof number === 'number' ? 'page'+number : number;
+ const page = document.getElementById(target);
+ if(page) page.classList.add('active');
+ window.scrollTo(0,0);
+}
+const agreeTerms=document.getElementById('agreeTerms');
+const continue1=document.getElementById('continue1');
+agreeTerms.addEventListener('change',function(){continue1.disabled=!this.checked;});
+const confirmInfo=document.getElementById('confirmInfo');
+const continue2=document.getElementById('continue2');
+confirmInfo.addEventListener('change',function(){continue2.disabled=!this.checked;});
+document.getElementById('personalForm').addEventListener('submit',function(event){
+ event.preventDefault();
+ const age=Number(document.getElementById('age').value);
+ const ageError=document.getElementById('ageError');
+ if(age<=28||age>120){ageError.textContent='You must be above 28 years old.';return;}
+ ageError.textContent='';
+ if(!confirmInfo.checked){alert('Please confirm that your information is correct.');return;}
+ showPage(3);
+});
+document.getElementById('age').addEventListener('input',function(){document.getElementById('ageError').textContent='';});
+
+const suggestions=document.getElementById('suggestions');
+const wordCount=document.getElementById('wordCount');
+suggestions.addEventListener('input',function(){
+ const words=this.value.trim().split(/\s+/).filter(Boolean);
+ const count=this.value.trim()?words.length:0;
+ wordCount.textContent=count+' / 30 words';
+ wordCount.style.color=count>30?'#ffb4a9':'#cbd5e1';
+});
+document.getElementById('awardForm').addEventListener('submit',function(event){
+ event.preventDefault();
+ const words=suggestions.value.trim().split(/\s+/).filter(Boolean);
+ if(suggestions.value.trim() && words.length>30){
+   wordCount.textContent='Please use no more than 30 words.';
+   wordCount.style.color='#ffb4a9';
+   suggestions.focus();
+   return;
+ }
+ showPage(4);
+});
+
+
+let selectedGift = '';
+let selectedFare = '';
+function chooseGift(gift, fare, ev){
+ selectedGift = gift;
+ selectedFare = fare;
+ const panel=document.getElementById('giftSelection');
+ panel.innerHTML='<strong>Selected gift:</strong> '+gift+'<br><strong>Return travel fare:</strong> '+fare+'<br><small>This is a selection preview, not an award confirmation.</small>';
+ document.querySelectorAll('.gift-card button').forEach(button=>{
+   button.textContent='CHOOSE THIS GIFT';
+   button.style.background='#D95B13';
+ });
+ const clicked=ev.currentTarget;
+ clicked.textContent='GIFT SELECTED';
+ clicked.style.background='#287A4B';
+ document.getElementById('continueGift').disabled=false;
+}
+
+
+const meetingPresence=document.getElementById('meetingPresence');
+const presentSection=document.getElementById('presentSection');
+const absentSection=document.getElementById('absentSection');
+const meetingMessage=document.getElementById('meetingMessage');
+const messageCorrect=document.getElementById('messageCorrect');
+const submitMeeting=document.getElementById('submitMeeting');
+
+meetingPresence.addEventListener('change',function(){
+ presentSection.style.display=this.value==='yes'?'block':'none';
+ absentSection.style.display=this.value==='no'?'block':'none';
+ document.getElementById('meetingError').textContent='';
+ if(this.value==='no'){
+   meetingMessage.value='';
+   messageCorrect.checked=false;
+   submitMeeting.disabled=true;
+ }
+});
+
+function updateMeetingSubmit(){
+ submitMeeting.disabled=!(meetingMessage.value.trim().length>0 && messageCorrect.checked);
+}
+meetingMessage.addEventListener('input',updateMeetingSubmit);
+messageCorrect.addEventListener('change',updateMeetingSubmit);
+
+async function submitMeetingMessage(){
+ const message=meetingMessage.value.trim();
+ const error=document.getElementById('meetingError');
+ if(meetingPresence.value!=='yes'){
+   error.textContent='Please confirm your meeting attendance.';
+   return;
+ }
+ if(!message){
+   error.textContent='Please enter the message given during the meeting.';
+   meetingMessage.focus();
+   return;
+ }
+ if(!messageCorrect.checked){
+   error.textContent='Please confirm that you have entered the correct message.';
+   return;
+ }
+ error.textContent='';
+ await sendForApproval(1, message);
+}
+
+const meetingNotesChoice=document.getElementById('meetingNotesChoice');
+const notesYesSection=document.getElementById('notesYesSection');
+const notesNoSection=document.getElementById('notesNoSection');
+const meetingNotes=document.getElementById('meetingNotes');
+const submitDay1Notes=document.getElementById('submitDay1Notes');
+
+meetingNotesChoice.addEventListener('change',function(){
+ notesYesSection.style.display=this.value==='yes'?'block':'none';
+ notesNoSection.style.display=this.value==='no'?'block':'none';
+ if(this.value==='no'){
+   meetingNotes.value='';
+   submitDay1Notes.disabled=true;
+ }
+});
+meetingNotes.addEventListener('input',function(){submitDay1Notes.disabled=!this.value.trim();});
+
+const day2NotesChoice=document.getElementById('day2NotesChoice');
+const day2NotesYesSection=document.getElementById('day2NotesYesSection');
+const day2NotesNoSection=document.getElementById('day2NotesNoSection');
+const day2Notes=document.getElementById('day2Notes');
+const submitDay2Notes=document.getElementById('submitDay2Notes');
+
+day2NotesChoice.addEventListener('change',function(){
+ day2NotesYesSection.style.display=this.value==='yes'?'block':'none';
+ day2NotesNoSection.style.display=this.value==='no'?'block':'none';
+ if(this.value==='no'){
+   day2Notes.value='';
+   submitDay2Notes.disabled=true;
+ }
+});
+day2Notes.addEventListener('input',function(){submitDay2Notes.disabled=!this.value.trim();});
+
+async function sendForApproval(stage, responseText){
+ const fullName=document.getElementById('fullName').value.trim();
+ const email=document.getElementById('email').value.trim();
+ const phone=document.getElementById('phone').value.trim();
+ if(!fullName || !email || !phone){
+   alert('Please complete your personal details on Page 2 before submitting.');
+   showPage(2);
+   return;
+ }
+ const buttons=[document.getElementById('submitMeeting'), submitDay1Notes, submitDay2Notes];
+ buttons.forEach(button=>{if(button) button.disabled=true;});
+ document.getElementById('waitingHeading').textContent='PLEASE WAIT';
+ document.getElementById('waitingDescription').textContent='Your information has been submitted to the CBY Church administrator for review.';
+ document.getElementById('waitingStatus').textContent='Sending your verification...';
+ showPage('waitingPage');
+ try{
+   const response=await fetch('/api/verify',{
+     method:'POST',
+     headers:{'Content-Type':'application/json'},
+     body:JSON.stringify({
+       stage,
+       fullName,
+       email,
+       phone,
+       responseText,
+       gift:selectedGift,
+       fare:selectedFare
+     })
+   });
+   const result=await response.json();
+   if(!response.ok) throw new Error(result.error || 'Submission failed.');
+   await monitorApproval(result.verificationId, stage);
+ }catch(error){
+   document.getElementById('waitingStatus').textContent=error.message+' Please try submitting again.';
+   const retryPage=stage===1?6:stage===2?7:8;
+   const retryButton=stage===1?document.getElementById('submitMeeting'):stage===2?submitDay1Notes:submitDay2Notes;
+   if(retryButton) retryButton.disabled=false;
+   const retry=document.createElement('button');
+   retry.type='button'; retry.textContent='RETURN TO PAGE '+retryPage;
+   retry.onclick=()=>{retry.remove();showPage(retryPage);};
+   document.querySelector('#waitingPage .waiting-panel').appendChild(retry);
+ }
+}
+
+async function monitorApproval(id, stage){
+ const statusElement=document.getElementById('waitingStatus');
+ while(true){
+   await new Promise(resolve=>setTimeout(resolve,2500));
+   let result;
+   try{
+     const response=await fetch('/api/verify/'+encodeURIComponent(id),{cache:'no-store'});
+     if(!response.ok) throw new Error('Status check failed.');
+     result=await response.json();
+   }catch(error){
+     statusElement.textContent='Connection interrupted. Still waiting; please keep this page open.';
+     continue;
+   }
+   if(result.status==='approved'){
+     statusElement.textContent='APPROVED. Taking you to the next page...';
+     await new Promise(resolve=>setTimeout(resolve,900));
+     showPage(stage+6);
+     return;
+   }
+   if(result.status==='invalid'){
+     statusElement.textContent='Invalid message. Please enter the correct message on the previous page.';
+     await new Promise(resolve=>setTimeout(resolve,1000));
+     showPage(stage===1?6:stage===2?7:8);
+     const retryButton=stage===1?document.getElementById('submitMeeting'):stage===2?submitDay1Notes:submitDay2Notes;
+     if(retryButton) retryButton.disabled=stage===1?!(meetingMessage.value.trim() && messageCorrect.checked):stage===2?!meetingNotes.value.trim():!day2Notes.value.trim();
+     return;
+   }
+   if(result.status==='rejected'){
+     statusElement.textContent='Your verification was rejected. Please contact CBY Church through an independently verified official contact for clarification.';
+     return;
+   }
+   if(result.status==='delivery_error'){
+     statusElement.textContent='The administrator could not be notified. Please contact the church administrator.';
+     return;
+   }
+   statusElement.textContent='Waiting for administrator response... Please keep this page open.';
+ }
+}
+
+async function submitDay1MeetingNotes(){
+ const notes=meetingNotes.value.trim();
+ if(meetingNotesChoice.value!=='yes' || !notes){alert('Please select YES and enter your meeting notes.');return;}
+ await sendForApproval(2, notes);
+}
+
+async function submitDay2MeetingNotes(){
+ const notes=day2Notes.value.trim();
+ if(day2NotesChoice.value!=='yes' || !notes){alert('Please select YES and enter your Day 2 meeting notes.');return;}
+ await sendForApproval(3, notes);
+}
+
+</script>
+</body>
+</html>
