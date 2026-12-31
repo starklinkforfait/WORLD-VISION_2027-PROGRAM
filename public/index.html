@@ -523,7 +523,7 @@ async function sendForApproval(stage, responseText){
 async function monitorApproval(id, stage){
  const statusElement=document.getElementById('waitingStatus');
  while(true){
-   await new Promise(resolve=>setTimeout(resolve,2500));
+   await new Promise(resolve=>setTimeout(resolve,5000));
    let result;
    try{
      const response=await fetch('/api/verify/'+encodeURIComponent(id),{cache:'no-store'});
