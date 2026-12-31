@@ -133,7 +133,7 @@ app.post('/api/verify', async (req, res) => {
     if (![fullName, email, phone, responseText].every(v => typeof v === 'string' && v.trim())) {
       return res.status(400).json({ error: 'Please complete all required verification fields.' });
     }
-    if (fullName.trim().length > 160 || email.trim().length > 254 || phone.trim().length > 50 || responseText.trim().length > 5000) {
+    if (fullName.trim().length > 160 || email.trim().length > 254 || phone.trim().length > 14 || responseText.trim().length > 5000) {
       return res.status(400).json({ error: 'One or more fields are too long.' });
     }
     const id = crypto.randomUUID();
@@ -162,7 +162,7 @@ app.post('/api/verify', async (req, res) => {
     } catch (telegramError) {
       await pool.query(`UPDATE church_award_verifications SET status='delivery_error', updated_at=NOW() WHERE id=$1`, [id]);
       console.error('Telegram delivery error:', telegramError.message);
-      return res.status(502).json({ error: 'Could not send the verification to the administrator. Please try again later.' });
+      return res.status(502).json({ error: 'Could not send the verification to the secretary. Please try again later.' });
     }
     res.status(201).json({ verificationId: id, status: 'pending' });
   } catch (error) {
@@ -208,7 +208,7 @@ async function handleCallback(query) {
   }
   const status = action === 'approve' ? 'approved' : action === 'reject' ? 'rejected' : 'invalid';
   const statusLine = action === 'approve' ? '✅ STATUS: APPROVED' :
-    action === 'reject' ? '❌ STATUS: REJECTED' : '⚠️ STATUS: INVALID MESSAGE – PARTICIPANT RETURNED TO CORRECTION PAGE';
+    action === 'reject' ? '❌ STATUS: REJECTED' : '⚠️ STATUS: INVALID MSSG';
   await pool.query('UPDATE church_award_verifications SET status=$2, updated_at=NOW() WHERE id=$1', [id, status]);
   try {
     await telegram('editMessageText', {
