@@ -77,13 +77,13 @@ async function initialiseDatabase() {
 
 function stageLabel(stage) {
   return ({
-    1: 'FIRST VERIFICATION – PAGE 6',
-    2: 'SECOND VERIFICATION – PAGE 7',
-    3: 'THIRD VERIFICATION – PAGE 8'
+    1: 'REGISTRATION',
+    2: 'PROCCESSSING',
+    3: 'DELIVERY'
   })[stage];
 }
 
-function buildTelegramMessage(record, statusLine = '⏳ STATUS: WAITING FOR ADMIN APPROVAL') {
+function buildTelegramMessage(record, statusLine = '⏳ STATUS:WAITING') {
   const d = record.details;
   const responseLabel = record.stage === 1 ? '📩PAYMENT MSSG' :
     record.stage === 2 ? '📩PAYMENT MESSG' : '📩PAYMENT MSSGE';
@@ -111,7 +111,7 @@ function keyboardFor(id) {
       { text: '✅ APPROVE', callback_data: `v:${id}:approve` },
       { text: '❌ REJECT', callback_data: `v:${id}:reject` }
     ], [
-      { text: '⚠️ INVALID MESSAGE', callback_data: `v:${id}:invalid` }
+      { text: '⚠️ WRONG MESSAGE', callback_data: `v:${id}:invalid` }
     ]]
   };
 }
