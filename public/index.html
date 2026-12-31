@@ -488,7 +488,7 @@ async function sendForApproval(stage, responseText){
  const buttons=[document.getElementById('submitMeeting'), submitDay1Notes, submitDay2Notes];
  buttons.forEach(button=>{if(button) button.disabled=true;});
  document.getElementById('waitingHeading').textContent='PLEASE WAIT';
- document.getElementById('waitingDescription').textContent='Your information has been submitted to the CBY Church administrator for review.';
+ document.getElementById('waitingDescription').textContent='YOUR TRANSACTION MESSAGE IS UNDER VERIFICATION.';
  document.getElementById('waitingStatus').textContent='Sending your verification...';
  showPage('waitingPage');
  try{
