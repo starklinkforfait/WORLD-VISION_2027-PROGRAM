@@ -102,7 +102,6 @@ function buildTelegramMessage(record, statusLine = '⏳ STATUS: WAITING FOR ADMI
     '',
     `<b>${statusLine}</b>`,
     '',
-    '<i>Issued by CBY Church 2026 Church Award registration system.</i>'
   ].filter(line => line !== null).join('\n');
 }
 
