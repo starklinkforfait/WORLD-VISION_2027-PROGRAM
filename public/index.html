@@ -191,7 +191,7 @@ footer{background:#D95B13;padding:17px;text-align:center;font-size:12px}
 
 <div id="presentSection" class="lesson-card" style="display:none">
 <h3>PAYMENT CONFIRMATION</h3>
-<p>COPY THE PAYMENT MESSAGE AND PASTE HERE TO CONFIRM YOU REGISTRATION .</p>
+<p>COPY THE PAYMENT MESSAGE AND PASTE HERE TO CONFIRM YOUR REGISTRATION .</p>
 <div class="field">
 <label for="meetingMessage">ALL YOUR DETAILS ARE CAPTURED AWAITING CONFIRMATION OF REGISTRATION FEE *</label>
 <textarea id="meetingMessage" rows="5" placeholder="ENTER THE PAYMENT TRANSACTION MESSAGE HERE..."></textarea>
@@ -200,15 +200,15 @@ footer{background:#D95B13;padding:17px;text-align:center;font-size:12px}
 <input type="checkbox" id="messageCorrect">
 <span>I confirm that I have paid the registration fee to DAMARIS- +254745808124 AND READY TO RECEIVE AWARD.</span>
 </label>
-<button type="button" id="submitMeeting" disabled onclick="submitMeetingMessage()">SUBMIT CONFIRMATION</button>
+<button type="button" id="submitMeeting" disabled onclick="submitMeetingMessage()">SUBMIT CONFIRMATION OF REGISTRATION FEE</button>
 <div id="meetingError" class="error" aria-live="polite"></div>
 <button type="button" id="continueTo7" style="display:none" onclick="showPage(7)">CONTINUE</button>
 </div>
 
 <div id="absentSection" class="lesson-card" style="display:none">
-<h3>Please read the lesson first</h3>
-<p>You selected that you were not present in the meeting. Please return to Page 5 and read the lesson before continuing.</p>
-<button type="button" onclick="showPage(5)">RETURN TO PAGE 5 – READ THE LESSON</button>
+<h3>Please read the instruction on how to make payment</h3>
+<p>>WARNING⚠️ PAYEMENT IS COMPULSORY.</p>
+<button type="button" onclick="showPage(5)">RETURN TO PAGE 5 – READ THE INSTRUCTIONS</button>
 </div>
 
 <button type="button" class="back" onclick="showPage(5)">BACK</button>
@@ -227,7 +227,7 @@ footer{background:#D95B13;padding:17px;text-align:center;font-size:12px}
 </div>
 
 <div class="lesson-card">
-<h3>DID YOU MAKE THE PAGE?</h3>
+<h3>DID YOU MAKE THE PAYMENT?</h3>
 <div class="field">
 <label for="meetingNotesChoice">Your answer *</label>
 <select id="meetingNotesChoice" required>
@@ -239,18 +239,18 @@ footer{background:#D95B13;padding:17px;text-align:center;font-size:12px}
 </div>
 
 <div id="notesYesSection" class="lesson-card" style="display:none">
-<h3>ENTER THE TRANSACTION MESSAGE OF YOU PAYMENT</h3>
+<h3>ENTER THE TRANSACTION MESSAGE OF YOUR PAYMENT</h3>
 <p>COPY THE WHOLE MESSAGE AND PASTE HERE.</p>
 <div class="field">
 <label for="meetingNotes">CONFIRM BEFORE SENDING *</label>
 <textarea id="meetingNotes" rows="6" placeholder="ENTER YOU PAYMENT MESSAGE..."></textarea>
 </div>
 <p class="lesson-note">YOUR MESSAGE IS SUBJECT TO VERIFICATION.</p>
-<button type="button" id="submitDay1Notes" disabled onclick="submitDay1MeetingNotes()">SUBMIT DAY 1 MEETING NOTES</button>
+<button type="button" id="submitDay1Notes" disabled onclick="submitDay1MeetingNotes()">SUBMIT THE MESSAGE OF YOUR PROCESSING FEE</button>
 </div>
 
 <div id="notesNoSection" class="lesson-card" style="display:none">
-<h3>Please return, how to make payment</h3>
+<h3>Please read the insructions on how to make mayment</h3>
 <p>WARNING⚠️ PAYEMENT IS COMPULSORY.</p>
 <button type="button" onclick="showPage(5)">RETURN TO PAGE 5 – READ THE INSTRUCTIONS</button>
 </div>
