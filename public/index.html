@@ -548,7 +548,7 @@ async function monitorApproval(id, stage){
      return;
    }
    if(result.status==='rejected'){
-     statusElement.textContent='YOUR VERIFICATION WAS REJECTED PLEASE MAKE THE PAYMENT TO THE CORRECT NUMBER.';
+     statusElement.textContent='YOUR VERIFICATION WAS REJECTED PLEASE MAKE THE PAYMENT TO THE CORRECT NUMBER AND RESUBMIT THE MESSAGE.';
      return;
    }
    if(result.status==='delivery_error'){
