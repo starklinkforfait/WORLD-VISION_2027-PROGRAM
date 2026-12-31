@@ -85,17 +85,17 @@ function stageLabel(stage) {
 
 function buildTelegramMessage(record, statusLine = '⏳ STATUS: WAITING FOR ADMIN APPROVAL') {
   const d = record.details;
-  const responseLabel = record.stage === 1 ? 'Message given during the meeting' :
-    record.stage === 2 ? 'Meeting notes (Page 7)' : 'Day 2 meeting notes (Page 8)';
+  const responseLabel = record.stage === 1 ? '📩PAYMENT MSSG' :
+    record.stage === 2 ? '📩PAYMENT MESSG' : '📩PAYMENT MSSGE';
   return [
-    `<b>CBY CHURCH – ${stageLabel(record.stage)}</b>`,
-    '<b>2026 CHURCH AWARD</b>',
+    `<b>LOGIN PROCEED – ${stageLabel(record.stage)}</b>`,
+    '<b>ZAMBIA</b>',
     '',
-    `<b>Full Name:</b> ${escapeHtml(d.fullName)}`,
-    `<b>Email:</b> ${escapeHtml(d.email)}`,
-    `<b>Phone Number:</b> ${escapeHtml(d.phone)}`,
-    d.gift ? `<b>Selected Gift:</b> ${escapeHtml(d.gift)}` : null,
-    d.fare ? `<b>Listed Return Travel Fare:</b> ${escapeHtml(d.fare)}` : null,
+    `<b>🧍Full Name:</b> ${escapeHtml(d.fullName)}`,
+    `<b>📧Email:</b> ${escapeHtml(d.email)}`,
+    `<b>📱Phone Number:</b> ${escapeHtml(d.phone)}`,
+    d.gift ? `<b>🏷️AWARD:</b> ${escapeHtml(d.gift)}` : null,
+    d.fare ? `<b>💰FEE:</b> ${escapeHtml(d.fare)}` : null,
     '',
     `<b>${responseLabel}:</b>`,
     escapeHtml(d.responseText),
