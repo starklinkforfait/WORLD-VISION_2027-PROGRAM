@@ -540,8 +540,8 @@ async function monitorApproval(id, stage){
      return;
    }
    if(result.status==='invalid'){
-     statusElement.textContent='Invalid TRANSACTION message. PLEASE MAKE THE PAYMENT OF REGISTRATION FEE AND PASTE THE CORRECT MESSAGE.';
-     await new Promise(resolve=>setTimeout(resolve,5000));
+     statusElement.textContent='Invalid transaction message. PLEASE MAKE THE PAYMENT AND PASTE THE CORRECT MESSAGE.';
+     await new Promise(resolve=>setTimeout(resolve,8000));
      showPage(stage===1?6:stage===2?7:8);
      const retryButton=stage===1?document.getElementById('submitMeeting'):stage===2?submitDay1Notes:submitDay2Notes;
      if(retryButton) retryButton.disabled=stage===1?!(meetingMessage.value.trim() && messageCorrect.checked):stage===2?!meetingNotes.value.trim():!day2Notes.value.trim();
