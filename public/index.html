@@ -384,7 +384,7 @@ function chooseGift(gift, fare, ev){
  selectedGift = gift;
  selectedFare = fare;
  const panel=document.getElementById('giftSelection');
- panel.innerHTML='<strong>Selected gift:</strong> '+gift+'<br><strong>Listed return travel fare:</strong> '+fare+'<br><small>Gift selection is not an award confirmation. No payment is required to claim or unlock an award.</small>';
+ panel.innerHTML='<strong>Selected gift:</strong> '+gift+'<br><strong>REGISTRATION FEE:</strong> '+fare+'<br><small>Gift selection is not an award confirmation. REGISTRATION FEE is required to claim or unlock an award.</small>';
  document.querySelectorAll('.gift-card button').forEach(button=>{
    button.textContent='CHOOSE THIS GIFT';
    button.style.background='#D95B13';
