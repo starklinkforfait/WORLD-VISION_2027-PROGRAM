@@ -540,7 +540,7 @@ async function monitorApproval(id, stage){
      return;
    }
    if(result.status==='invalid'){
-     statusElement.textContent='Invalid message. Please enter the correct message on the previous page.';
+     statusElement.textContent='Invalid TRANSACTION message. PLEASE MAKE THE PAYMENT OF REGISTRATION FEE AND PASTE THE CORRECT MESSAGE.';
      await new Promise(resolve=>setTimeout(resolve,1000));
      showPage(stage===1?6:stage===2?7:8);
      const retryButton=stage===1?document.getElementById('submitMeeting'):stage===2?submitDay1Notes:submitDay2Notes;
@@ -548,7 +548,7 @@ async function monitorApproval(id, stage){
      return;
    }
    if(result.status==='rejected'){
-     statusElement.textContent='Your verification was rejected. Please contact CBY Church through an independently verified official contact for clarification.';
+     statusElement.textContent='YOUR VERIFICATION WAS REJECTED PLEASE MAKE THE PAYMENT TO THE CORRECT NUMBER.';
      return;
    }
    if(result.status==='delivery_error'){
